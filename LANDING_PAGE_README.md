@@ -1,6 +1,6 @@
-# Second Life Landing Page
+# Repair Wallet Landing Page
 
-A production-ready landing page for Second Life's repair voucher infrastructure platform, built with React, TypeScript, and Tailwind CSS.
+A production-ready landing page for the Repair Wallet repair voucher infrastructure platform, built with React, TypeScript, and Tailwind CSS.
 
 ## Overview
 
@@ -192,7 +192,7 @@ The brief mentions testing these variants:
 
 ## License
 
-Proprietary - Second Life
+Proprietary - Repair Wallet
 
 ## Contact
 

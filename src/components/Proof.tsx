@@ -45,7 +45,7 @@ export default function Proof() {
             Austria's nationwide repair voucher program demonstrated the viability of the receipt-based reimbursement model at scale. The program successfully processed tens of thousands of repair vouchers, prevented significant CO₂ emissions, and achieved high satisfaction rates among both citizens and repair shops.
           </p>
           <p className="text-slate-600 leading-relaxed">
-            Second Life builds on this proven foundation, making the infrastructure accessible to any government or corporation through a white-label platform that's faster to deploy and more cost-effective than custom builds.
+            Repair Wallet builds on this proven foundation, making the infrastructure accessible to any government or corporation through a white-label platform that's faster to deploy and more cost-effective than custom builds.
           </p>
         </div>
       </div>

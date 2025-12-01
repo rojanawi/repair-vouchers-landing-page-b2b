@@ -118,7 +118,7 @@ export default function IndustryTabs() {
                   <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
                   <div>
                     <h4 className="font-semibold text-slate-900 mb-1">Zero Admin Overhead</h4>
-                    <p className="text-slate-600 text-sm">Turnkey solution managed entirely by Second Life</p>
+                    <p className="text-slate-600 text-sm">Turnkey solution managed entirely by Repair Wallet</p>
                   </div>
                 </div>
 

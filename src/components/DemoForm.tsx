@@ -40,7 +40,7 @@ export default function DemoForm() {
         <div className="text-center mb-12">
           <h2 className="text-4xl sm:text-5xl font-bold text-slate-900 mb-4">Book a demo</h2>
           <p className="text-xl text-slate-600">
-            See how Second Life can help you launch your circular economy program
+            See how Repair Wallet can help you launch your circular economy program
           </p>
         </div>
 
@@ -176,7 +176,7 @@ export default function DemoForm() {
                   className="mt-1 w-4 h-4 text-emerald-600 border-slate-300 rounded focus:ring-emerald-500"
                 />
                 <label htmlFor="consent" className="text-sm text-slate-600">
-                  I agree to the privacy policy and consent to be contacted about Second Life services and updates. *
+                  I agree to the privacy policy and consent to be contacted about Repair Wallet services and updates. *
                 </label>
               </div>
 

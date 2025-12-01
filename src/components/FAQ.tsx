@@ -4,19 +4,19 @@ import { ChevronDown } from 'lucide-react';
 const faqs = [
   {
     question: 'Who pays for the repairs?',
-    answer: 'Your organization (government or corporation) funds the voucher program budget. Users receive reimbursements up to the amount you specify (e.g., 50-100% of repair costs). Repair shops receive full payment directly from customers, and Second Life handles the reimbursement to users.'
+    answer: 'Your organization (government or corporation) funds the voucher program budget. Users receive reimbursements up to the amount you specify (e.g., 50-100% of repair costs). Repair shops receive full payment directly from customers, and Repair Wallet handles the reimbursement to users.'
   },
   {
     question: 'How do shops get reimbursed?',
-    answer: 'Shops receive payment directly from customers at the time of service—there is no commission or delayed payment from Second Life. The platform reimburses users after receipt validation, making it zero-friction for repair businesses to participate.'
+    answer: 'Shops receive payment directly from customers at the time of service—there is no commission or delayed payment from Repair Wallet. The platform reimburses users after receipt validation, making it zero-friction for repair businesses to participate.'
   },
   {
     question: 'Is the platform GDPR compliant?',
-    answer: 'Yes. Second Life is designed GDPR-native from day one. We implement data minimization, user consent management, and secure data handling. All personal data is encrypted and stored within EU-compliant infrastructure. Privacy policy and data processing agreements are provided.'
+    answer: 'Yes. Repair Wallet is designed GDPR-native from day one. We implement data minimization, user consent management, and secure data handling. All personal data is encrypted and stored within EU-compliant infrastructure. Privacy policy and data processing agreements are provided.'
   },
   {
     question: 'Can we customize the platform for our brand?',
-    answer: 'Absolutely. Second Life offers white-label customization including your logo, colors, domain name, and branded mobile apps. Users see your organization branding, not Second Life branding.'
+    answer: 'Absolutely. Repair Wallet offers white-label customization including your logo, colors, domain name, and branded mobile apps. Users see your organization branding, not Repair Wallet branding.'
   },
   {
     question: 'What if our employees or citizens want to use shops outside Switzerland?',

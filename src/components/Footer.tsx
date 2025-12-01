@@ -13,7 +13,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           <div>
-            <h3 className="text-2xl font-bold mb-4">Second Life</h3>
+            <h3 className="text-2xl font-bold mb-4">Repair Wallet</h3>
             <p className="text-slate-400 leading-relaxed">
               Infrastructure layer for circular economy voucher programs.
             </p>
@@ -81,7 +81,7 @@ export default function Footer() {
         <div className="border-t border-slate-800 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-slate-400 text-sm">
-              © 2025 Second Life. All rights reserved.
+              &copy; 2025 Repair Wallet. All rights reserved.
             </p>
 
             <div className="flex gap-4">

@@ -1,4 +1,4 @@
-# Landing Page Brief — Second Life (Repair Voucher Infrastructure)
+# Landing Page Brief — Repair Wallet (Repair Voucher Infrastructure)
 
 **Last Updated**: 2025-11-30
 **Owner**: Content & Outreach Agent
@@ -185,7 +185,7 @@ Analytics & Conversion Tracking:
 - Integrate with a lightweight CRM or sheet (Zapier/HubSpot) to collect leads
 
 Key SEO & OG Meta:
-- Title tag: "Second Life — Launch repair voucher programs & track CO₂"
+- Title tag: "Repair Wallet — Launch repair voucher programs & track CO₂"
 - Meta description: "White-label infrastructure for governments & corporations to deploy repair and second-hand voucher programs with AI receipt validation, fraud prevention, and CO₂ reporting. Book a demo."
 - Open Graph: `og:title`, `og:description`, `og:image` should point to hero image
 - Add structured data (Organization, ContactPoint, WebPage) using JSON-LD
