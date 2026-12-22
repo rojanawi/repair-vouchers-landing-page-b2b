@@ -1,45 +1,60 @@
-import { Zap, Shield, Globe, TrendingUp } from 'lucide-react';
+import { Zap, Shield, Globe, BarChart3 } from 'lucide-react';
 
 const benefits = [
   {
     icon: Zap,
-    title: 'Quick Deploy',
-    description: '2–3 months vs custom builds taking 12–18 months'
-  },
-  {
-    icon: Shield,
-    title: 'Built-in Compliance',
-    description: 'Fraud prevention, GDPR-ready, and automated business verification'
+    metric: '2–3 mo',
+    title: 'Rapid Deployment',
+    description:
+      'Launch a branded municipal or corporate voucher program in weeks rather than a 12–18 month custom IT build.',
   },
   {
     icon: Globe,
-    title: 'Zero Integration',
-    description: 'Works with any repair shop or second-hand store from day one'
+    metric: '100%',
+    title: 'Zero Shop Integration',
+    description:
+      'Works with every licensed repair shop and second-hand store from day one—no POS hardware, no merchant onboarding bottleneck.',
   },
   {
-    icon: TrendingUp,
-    title: 'Real-time CO₂ Impact',
-    description: 'Track environmental savings with instant reporting dashboards'
-  }
+    icon: Shield,
+    metric: 'GDPR',
+    title: 'Built-in Compliance',
+    description:
+      'Automated Zefix & VIES business checks, duplicate-receipt detection, and EU/Swiss data residency by design.',
+  },
+  {
+    icon: BarChart3,
+    metric: 'CSRD',
+    title: 'Audit-Ready CO₂ Ledger',
+    description:
+      'Every validated repair automatically logs category-specific carbon savings for policy briefings and ESG filings.',
+  },
 ];
 
 export default function Benefits() {
   return (
-    <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+    <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white border-y border-stone-200/80">
       <div className="max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-0 lg:divide-x lg:divide-stone-200">
           {benefits.map((benefit, index) => {
             const Icon = benefit.icon;
             return (
               <div
                 key={index}
-                className="group p-6 rounded-xl border border-slate-200 hover:border-emerald-500 hover:shadow-lg transition-all"
+                className="lg:px-8 first:lg:pl-0 last:lg:pr-0 flex flex-col justify-between"
               >
-                <div className="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center mb-4 group-hover:bg-emerald-600 transition-colors">
-                  <Icon className="text-emerald-600 group-hover:text-white transition-colors" size={24} />
+                <div>
+                  <div className="flex items-center justify-between mb-4">
+                    <div className="w-10 h-10 rounded-lg bg-[#FAF9F6] border border-stone-200 flex items-center justify-center">
+                      <Icon className="text-[#0F3D2E]" size={20} />
+                    </div>
+                    <span className="font-mono-num text-xs font-semibold tracking-wider uppercase text-emerald-800 bg-emerald-50 px-2.5 py-1 rounded">
+                      {benefit.metric}
+                    </span>
+                  </div>
+                  <h3 className="text-lg font-bold text-slate-950 mb-2">{benefit.title}</h3>
+                  <p className="text-sm text-slate-600 leading-relaxed">{benefit.description}</p>
                 </div>
-                <h3 className="text-xl font-semibold text-slate-900 mb-2">{benefit.title}</h3>
-                <p className="text-slate-600 leading-relaxed">{benefit.description}</p>
               </div>
             );
           })}

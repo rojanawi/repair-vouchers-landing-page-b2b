@@ -1,111 +1,132 @@
-import { Check } from 'lucide-react';
+import { Check, ArrowRight } from 'lucide-react';
 
-export default function Pricing() {
-  const handlePilotClick = () => {
-    const element = document.getElementById('demo');
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
+interface PricingProps {
+  onSelectPlan: (interest: string) => void;
+}
 
+export default function Pricing({ onSelectPlan }: PricingProps) {
   return (
-    <section id="pricing" className="py-20 px-4 sm:px-6 lg:px-8 bg-slate-50">
+    <section id="pricing" className="py-24 px-4 sm:px-6 lg:px-8 bg-[#FAF9F6]">
       <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl sm:text-5xl font-bold text-slate-900 mb-4">Pricing</h2>
-          <p className="text-xl text-slate-600 max-w-2xl mx-auto">
-            Flexible pricing designed for government budgets and corporate benefit programs
+        <div className="text-center max-w-2xl mx-auto mb-14">
+          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-800 mb-3">
+            Transparent Licensing
+          </p>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950 mb-4">
+            Structured for public budgets and corporate rollouts.
+          </h2>
+          <p className="text-lg text-slate-600">
+            Predictable annual or monthly licensing—never pay custom software development markups.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-          <div className="bg-white rounded-2xl shadow-lg border border-slate-200 p-8 hover:shadow-xl transition-shadow">
-            <h3 className="text-2xl font-bold text-slate-900 mb-2">Government & Public</h3>
-            <div className="mb-6">
-              <span className="text-4xl font-bold text-slate-900">CHF 30K–100K</span>
-              <span className="text-slate-600 ml-2">per year</span>
+          {/* Government */}
+          <div className="bg-white rounded-3xl border border-stone-200/90 p-8 sm:p-10 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wider text-emerald-800 mb-2">
+                Public Sector
+              </p>
+              <h3 className="text-2xl font-bold text-slate-950 mb-3">Government &amp; Municipal</h3>
+              <div className="pb-6 mb-6 border-b border-stone-100">
+                <span className="font-mono-num text-3xl sm:text-4xl font-bold text-slate-950">
+                  CHF 30K–100K
+                </span>
+                <span className="text-slate-500 text-sm ml-2">/ year</span>
+                <p className="text-xs text-slate-500 mt-1.5 font-mono-num">
+                  + CHF 0.20–0.50 per validated voucher
+                </p>
+              </div>
+
+              <ul className="space-y-3.5 mb-8">
+                {[
+                  'Full white-label portal & citizen mobile apps',
+                  '4-language receipt OCR + Zefix & VIES verification',
+                  'Automated fraud screening & budget controls',
+                  'Real-time CO₂e & regional policy dashboards',
+                  'EU/Swiss GDPR residency & procurement documentation',
+                ].map((item) => (
+                  <li key={item} className="flex gap-3 text-sm text-slate-700">
+                    <Check className="text-emerald-700 flex-shrink-0 mt-0.5" size={18} />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
 
-            <ul className="space-y-3 mb-8">
-              <li className="flex gap-3">
-                <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                <span className="text-slate-700">Platform access and hosting</span>
-              </li>
-              <li className="flex gap-3">
-                <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                <span className="text-slate-700">CHF 0.20–0.50 per voucher processed</span>
-              </li>
-              <li className="flex gap-3">
-                <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                <span className="text-slate-700">White-label customization</span>
-              </li>
-              <li className="flex gap-3">
-                <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                <span className="text-slate-700">CO₂ reporting and policy dashboards</span>
-              </li>
-              <li className="flex gap-3">
-                <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                <span className="text-slate-700">GDPR compliance and security</span>
-              </li>
-            </ul>
-
             <button
-              onClick={handlePilotClick}
-              className="w-full bg-emerald-600 text-white py-3 rounded-lg hover:bg-emerald-700 transition-colors font-semibold"
+              onClick={() => onSelectPlan('Government & Public Annual License')}
+              className="w-full inline-flex items-center justify-center gap-2 bg-[#0F3D2E] text-white py-3.5 rounded-xl hover:bg-emerald-900 transition-colors font-semibold text-sm"
             >
-              Request pilot program
+              Request government proposal
+              <ArrowRight size={16} />
             </button>
           </div>
 
-          <div className="bg-white rounded-2xl shadow-lg border border-slate-200 p-8 hover:shadow-xl transition-shadow">
-            <h3 className="text-2xl font-bold text-slate-900 mb-2">Corporate</h3>
-            <div className="mb-6">
-              <span className="text-4xl font-bold text-slate-900">CHF 3K–15K</span>
-              <span className="text-slate-600 ml-2">per month</span>
+          {/* Corporate */}
+          <div className="bg-white rounded-3xl border border-stone-200/90 p-8 sm:p-10 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">
+                Enterprise ESG
+              </p>
+              <h3 className="text-2xl font-bold text-slate-950 mb-3">Corporate Benefits</h3>
+              <div className="pb-6 mb-6 border-b border-stone-100">
+                <span className="font-mono-num text-3xl sm:text-4xl font-bold text-slate-950">
+                  CHF 3K–15K
+                </span>
+                <span className="text-slate-500 text-sm ml-2">/ month</span>
+                <p className="text-xs text-slate-500 mt-1.5 font-mono-num">
+                  Scaled for 500–5,000+ employees
+                </p>
+              </div>
+
+              <ul className="space-y-3.5 mb-8">
+                {[
+                  'Branded employee benefit portal & mobile app',
+                  'CSRD-ready Scope 3 CO₂e reporting exports',
+                  'HRIS roster sync & enterprise SSO support',
+                  'Instant receipt reimbursement with zero HR workload',
+                  'Dedicated customer success & launch communications kit',
+                ].map((item) => (
+                  <li key={item} className="flex gap-3 text-sm text-slate-700">
+                    <Check className="text-emerald-700 flex-shrink-0 mt-0.5" size={18} />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
 
-            <ul className="space-y-3 mb-8">
-              <li className="flex gap-3">
-                <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                <span className="text-slate-700">Platform and employee app access</span>
-              </li>
-              <li className="flex gap-3">
-                <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                <span className="text-slate-700">CSRD-ready ESG reporting</span>
-              </li>
-              <li className="flex gap-3">
-                <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                <span className="text-slate-700">HRIS integration support</span>
-              </li>
-              <li className="flex gap-3">
-                <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                <span className="text-slate-700">Real-time CO₂ impact dashboards</span>
-              </li>
-              <li className="flex gap-3">
-                <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                <span className="text-slate-700">Dedicated customer success manager</span>
-              </li>
-            </ul>
-
             <button
-              onClick={handlePilotClick}
-              className="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition-colors font-semibold"
+              onClick={() => onSelectPlan('Corporate Benefits Program')}
+              className="w-full inline-flex items-center justify-center gap-2 bg-slate-900 text-white py-3.5 rounded-xl hover:bg-slate-800 transition-colors font-semibold text-sm"
             >
-              Request demo
+              Request corporate demo
+              <ArrowRight size={16} />
             </button>
           </div>
         </div>
 
-        <div className="mt-12 bg-emerald-50 rounded-xl p-8 border border-emerald-200 max-w-3xl mx-auto">
-          <h3 className="text-2xl font-bold text-slate-900 mb-3">3-Month Pilot Program</h3>
-          <p className="text-slate-700 mb-4 leading-relaxed">
-            Start with a low-risk pilot for CHF 15K–30K. Perfect for municipalities and mid-sized corporations wanting to validate the program before committing to a full rollout.
-          </p>
+        {/* Pilot Banner */}
+        <div className="mt-10 max-w-5xl mx-auto bg-white rounded-2xl p-7 sm:p-9 border border-stone-200/90 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="max-w-2xl">
+            <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-emerald-800 mb-2">
+              Low-Risk Validation
+            </div>
+            <h3 className="text-xl sm:text-2xl font-bold text-slate-950 mb-2">
+              Start with a 3-Month Pilot Program —{' '}
+              <span className="font-mono-num text-emerald-800">CHF 15K–30K</span>
+            </h3>
+            <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Validate citizen or employee adoption, verify OCR accuracy on local receipts, and
+              present real CO₂ results to stakeholders before committing to an annual rollout.
+            </p>
+          </div>
           <button
-            onClick={handlePilotClick}
-            className="bg-emerald-600 text-white px-8 py-3 rounded-lg hover:bg-emerald-700 transition-colors font-semibold"
+            onClick={() => onSelectPlan('3-Month Pilot Program (CHF 15K–30K)')}
+            className="flex-shrink-0 inline-flex items-center justify-center gap-2 bg-[#FAF9F6] hover:bg-stone-100 text-slate-950 border border-stone-300 px-6 py-3.5 rounded-xl font-semibold text-sm transition-colors"
           >
-            Learn more about pilots
+            Scope a pilot
+            <ArrowRight size={16} />
           </button>
         </div>
       </div>

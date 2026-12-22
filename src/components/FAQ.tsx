@@ -4,64 +4,85 @@ import { ChevronDown } from 'lucide-react';
 const faqs = [
   {
     question: 'Who pays for the repairs?',
-    answer: 'Your organization (government or corporation) funds the voucher program budget. Users receive reimbursements up to the amount you specify (e.g., 50-100% of repair costs). Repair shops receive full payment directly from customers, and Repair Wallet handles the reimbursement to users.'
+    answer:
+      'Your organization (government or corporation) funds the voucher program budget. Users receive reimbursements up to the rules you configure (for example, 50% of repair costs up to CHF 200). Repair shops are paid directly by the customer at the counter, and Repair Wallet reimburses the user.',
   },
   {
-    question: 'How do shops get reimbursed?',
-    answer: 'Shops receive payment directly from customers at the time of service—there is no commission or delayed payment from Repair Wallet. The platform reimburses users after receipt validation, making it zero-friction for repair businesses to participate.'
+    question: 'Do local repair shops need to sign up or install software?',
+    answer:
+      'No. That is the core advantage of the receipt-based model: shops receive full payment immediately from customers with zero commission, zero delayed settlements, and zero POS integration. Every licensed repair business in your region works from day one.',
   },
   {
-    question: 'Is the platform GDPR compliant?',
-    answer: 'Yes. Repair Wallet is designed GDPR-native from day one. We implement data minimization, user consent management, and secure data handling. All personal data is encrypted and stored within EU-compliant infrastructure. Privacy policy and data processing agreements are provided.'
+    question: 'Is the platform GDPR and Swiss FADP compliant?',
+    answer:
+      'Yes. Repair Wallet is engineered GDPR- and Swiss FADP-native with data minimization, encrypted storage in EU/Swiss data centers, explicit user consent flows, and standard Data Processing Agreements (DPAs) ready for procurement review.',
   },
   {
-    question: 'Can we customize the platform for our brand?',
-    answer: 'Absolutely. Repair Wallet offers white-label customization including your logo, colors, domain name, and branded mobile apps. Users see your organization branding, not Repair Wallet branding.'
+    question: 'Can we white-label the portal and mobile app?',
+    answer:
+      'Yes. We configure your domain, logo, color palette, email templates, and mobile branding so citizens or employees interact exclusively with your municipal or corporate program identity.',
   },
   {
-    question: 'What if our employees or citizens want to use shops outside Switzerland?',
-    answer: 'The platform currently supports Swiss and Austrian businesses through Zefix and VIES verification. We can expand to additional EU countries based on your program requirements. Receipt OCR works across 4 languages (German, French, Italian, English).'
+    question: 'Which countries and languages are supported?',
+    answer:
+      'We verify merchants automatically via Zefix (Switzerland) and VIES (EU), and our receipt OCR supports German, French, Italian, and English out of the box—with straightforward expansion to additional European registers.',
   },
   {
-    question: 'How long does deployment take?',
-    answer: 'Government programs typically launch in 2–3 months including setup, configuration, and pilot testing. Corporate programs can deploy in 1–2 months. Custom builds typically take 12–18 months in comparison.'
-  }
+    question: 'How quickly can we launch?',
+    answer:
+      'Corporate programs typically go live in 1–2 months; municipal and cantonal programs launch in 2–3 months including configuration, branding, and pilot testing—compared to 12–18 months for custom builds.',
+  },
 ];
 
 export default function FAQ() {
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+    <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white border-t border-stone-200/80">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-4xl sm:text-5xl font-bold text-slate-900 mb-4">Frequently asked questions</h2>
-          <p className="text-xl text-slate-600">
-            Common questions about implementation and compliance
+          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-800 mb-3">
+            Implementation &amp; Compliance
+          </p>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950 mb-4">
+            Frequently asked questions
+          </h2>
+          <p className="text-lg text-slate-600">
+            Key details on program funding, shop friction, data residency, and launch timelines.
           </p>
         </div>
 
-        <div className="space-y-4">
-          {faqs.map((faq, index) => (
-            <div key={index} className="border border-slate-200 rounded-lg overflow-hidden">
-              <button
-                onClick={() => setOpenIndex(openIndex === index ? null : index)}
-                className="w-full flex justify-between items-center p-6 text-left hover:bg-slate-50 transition-colors"
-              >
-                <span className="font-semibold text-slate-900 pr-8">{faq.question}</span>
-                <ChevronDown
-                  className={`text-slate-400 flex-shrink-0 transition-transform ${openIndex === index ? 'rotate-180' : ''}`}
-                  size={20}
-                />
-              </button>
+        <div className="divide-y divide-stone-200 border-y border-stone-200">
+          {faqs.map((faq, index) => {
+            const isOpen = openIndex === index;
+            return (
+              <div key={faq.question}>
+                <button
+                  onClick={() => setOpenIndex(isOpen ? null : index)}
+                  aria-expanded={isOpen}
+                  className="w-full flex justify-between items-center py-6 text-left group"
+                >
+                  <span className="font-semibold text-base sm:text-lg text-slate-950 pr-8 group-hover:text-emerald-800 transition-colors">
+                    {faq.question}
+                  </span>
+                  <ChevronDown
+                    className={`text-slate-400 flex-shrink-0 transition-transform duration-200 ${
+                      isOpen ? 'rotate-180 text-emerald-800' : ''
+                    }`}
+                    size={20}
+                  />
+                </button>
 
-              {openIndex === index && (
-                <div className="px-6 pb-6">
-                  <p className="text-slate-600 leading-relaxed">{faq.answer}</p>
-                </div>
-              )}
-            </div>
-          ))}
+                {isOpen && (
+                  <div className="pb-6 pr-8">
+                    <p className="text-slate-600 leading-relaxed text-sm sm:text-base">
+                      {faq.answer}
+                    </p>
+                  </div>
+                )}
+              </div>
+            );
+          })}
         </div>
       </div>
     </section>

@@ -1,62 +1,105 @@
-import { Upload, CheckCircle, Banknote } from 'lucide-react';
+import { Upload, ShieldCheck, Banknote } from 'lucide-react';
 
 const steps = [
   {
+    number: '01',
     icon: Upload,
-    title: 'User uploads receipt',
-    description: 'AI-powered OCR extracts data automatically from receipts in 4 languages with 95%+ accuracy'
+    title: 'Citizen or employee uploads receipt',
+    description:
+      'After repairing an item at any local shop, the user snaps a photo of the receipt. Multilingual AI OCR extracts merchant, VAT/UID, item category, and total across German, French, Italian, and English.',
   },
   {
-    icon: CheckCircle,
-    title: 'Platform validates',
-    description: 'Automated fraud detection verifies business legitimacy and prevents duplicate claims'
+    number: '02',
+    icon: ShieldCheck,
+    title: 'Automated registry & fraud verification',
+    description:
+      'Repair Wallet cross-checks the business against Zefix (Switzerland) and VIES (EU), verifies repair-category eligibility, and flags duplicate uploads or anomalous claims before funds move.',
   },
   {
+    number: '03',
     icon: Banknote,
-    title: 'Instant reimbursement',
-    description: 'Users receive payment and admins see real-time CO₂ impact in the dashboard'
-  }
+    title: 'Instant payout & real-time CO₂ ledger',
+    description:
+      'Approved claims reimburse the user automatically via SEPA/Swiss bank rails or Stripe while updating your program budget burn and CSRD-compliant CO₂ impact dashboard in real time.',
+  },
 ];
 
 export default function HowItWorks() {
   return (
-    <section className="py-20 px-4 sm:px-6 lg:px-8 bg-slate-50">
+    <section id="how-it-works" className="py-24 px-4 sm:px-6 lg:px-8 bg-[#FAF9F6]">
       <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl sm:text-5xl font-bold text-slate-900 mb-4">How it works</h2>
-          <p className="text-xl text-slate-600 max-w-2xl mx-auto">
-            Three simple steps from receipt to reimbursement with full transparency
+        <div className="max-w-2xl mb-14">
+          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-800 mb-3">
+            Receipt-Based Architecture
+          </p>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950 mb-4">
+            Three steps from paper receipt to verified climate impact.
+          </h2>
+          <p className="text-lg text-slate-600">
+            By reimbursing consumers directly from their receipt, programs skip months of repair-shop
+            onboarding and work nationwide from day one.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {steps.map((step, index) => {
-            const Icon = step.icon;
-            return (
-              <div key={index} className="relative">
-                <div className="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition-shadow h-full">
-                  <div className="flex items-center justify-center w-16 h-16 bg-emerald-600 text-white rounded-full text-2xl font-bold mb-6">
-                    {index + 1}
-                  </div>
-
-                  <div className="w-12 h-12 bg-emerald-50 rounded-lg flex items-center justify-center mb-4">
-                    <Icon className="text-emerald-600" size={24} />
-                  </div>
-
-                  <h3 className="text-2xl font-semibold text-slate-900 mb-3">{step.title}</h3>
-                  <p className="text-slate-600 leading-relaxed">{step.description}</p>
-                </div>
-
-                {index < steps.length - 1 && (
-                  <div className="hidden md:block absolute top-1/2 -right-4 transform -translate-y-1/2 text-emerald-600">
-                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                    </svg>
-                  </div>
-                )}
+        <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          {/* Editorial photography column */}
+          <div className="lg:col-span-5">
+            <div className="rounded-2xl overflow-hidden shadow-lg border border-stone-200/80 bg-white">
+              <div className="aspect-[4/3] overflow-hidden">
+                <img
+                  src="/images/receipt-scan.jpg"
+                  alt="Person photographing a paper repair receipt with a smartphone beside a repaired laptop"
+                  className="w-full h-full object-cover"
+                />
               </div>
-            );
-          })}
+              <div className="p-5 bg-white border-t border-stone-100 flex items-center justify-between gap-4">
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+                    Average processing time
+                  </p>
+                  <p className="font-mono-num text-xl font-bold text-slate-950 mt-0.5">
+                    &lt; 12 seconds
+                  </p>
+                </div>
+                <div className="text-right">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+                    Supported languages
+                  </p>
+                  <p className="font-mono-num text-sm font-semibold text-emerald-800 mt-1">
+                    DE · FR · IT · EN
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Steps column */}
+          <div className="lg:col-span-7 space-y-6">
+            {steps.map((step) => {
+              const Icon = step.icon;
+              return (
+                <div
+                  key={step.number}
+                  className="bg-white rounded-2xl p-6 sm:p-7 border border-stone-200/90 shadow-sm hover:shadow-md transition-shadow flex gap-5"
+                >
+                  <div className="flex-shrink-0 flex flex-col items-center">
+                    <span className="font-mono-num text-xs font-bold text-emerald-800 bg-emerald-50 border border-emerald-200/70 px-2.5 py-1 rounded-md mb-3">
+                      {step.number}
+                    </span>
+                    <div className="w-10 h-10 rounded-lg bg-[#0F3D2E] text-white flex items-center justify-center">
+                      <Icon size={19} />
+                    </div>
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold text-slate-950 mb-2">{step.title}</h3>
+                    <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                      {step.description}
+                    </p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
         </div>
       </div>
     </section>

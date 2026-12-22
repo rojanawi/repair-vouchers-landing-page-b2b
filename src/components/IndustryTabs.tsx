@@ -1,144 +1,198 @@
-import { useState } from 'react';
-import { Building, Briefcase, Check } from 'lucide-react';
+import { Building, Briefcase, Check, ArrowRight } from 'lucide-react';
+import type { IndustryTab } from '../App';
 
-export default function IndustryTabs() {
-  const [activeTab, setActiveTab] = useState<'government' | 'corporate'>('government');
+interface IndustryTabsProps {
+  activeTab: IndustryTab;
+  onTabChange: (tab: IndustryTab) => void;
+  onRequestDemo: (interest: string) => void;
+}
+
+const solutions = {
+  government: {
+    id: 'government',
+    eyebrow: 'Municipalities, Cantons & Ministries',
+    title: 'Government & Public Programs',
+    subtitle:
+      'Deploy EU-compliant repair and second-hand subsidy schemes quickly and affordably while backing local craft businesses and demonstrating measurable climate outcomes.',
+    image: '/images/gov-city.jpg',
+    imageAlt: 'Sunlit European neighborhood street with a local bicycle and appliance repair studio',
+    imageCaption: 'Supports independent neighborhood repair shops with zero POS integration.',
+    highlights: [
+      {
+        title: 'Fast Deployment',
+        text: 'Launch in 2–3 months vs. 12–18 months for custom public-sector tenders.',
+      },
+      {
+        title: '60–70% Lower Total Cost',
+        text: 'Shared battle-tested infrastructure avoids bespoke engineering and maintenance.',
+      },
+      {
+        title: 'EU Directive 2024/1799 Ready',
+        text: 'Directly supports national & municipal Right to Repair circularity mandates.',
+      },
+      {
+        title: 'Transparent Policy Reporting',
+        text: 'Live budget burn, regional distribution, and CO₂ avoidance dashboards for council review.',
+      },
+    ],
+    calloutTitle: 'Built on the Austrian Reparaturbonus blueprint',
+    calloutText:
+      'Receipt-based reimbursement scales cleanly across cities and cantons—33,000+ repairs processed and 3,000+ tons of CO₂ prevented in Austria.',
+    ctaLabel: 'Discuss a public-sector pilot',
+    ctaInterest: 'Government / Municipal Program',
+  },
+  corporate: {
+    id: 'corporate',
+    eyebrow: 'HR, People & Sustainability Teams',
+    title: 'Corporate ESG & Employee Benefits',
+    subtitle:
+      'Give employees an authentic annual repair & second-hand allowance that builds everyday sustainability habits while generating verified data for CSRD reporting.',
+    image: '/images/workplace-team.jpg',
+    imageAlt: 'Colleagues in a sunlit European timber office with a freshly repaired laptop and headphones',
+    imageCaption: 'High-engagement green perk for 500–5,000+ employee organizations.',
+    highlights: [
+      {
+        title: 'CSRD-Ready ESG Disclosure',
+        text: 'Automated Scope 3 avoidance tracking exported directly in audit-ready formats.',
+      },
+      {
+        title: 'Authentic Employee Engagement',
+        text: 'Practical benefit covering laptops, bikes, appliances, footwear, and clothing.',
+      },
+      {
+        title: 'Zero HR Admin Overhead',
+        text: 'Receipt validation, fraud checks, and employee reimbursements run automatically.',
+      },
+      {
+        title: '1–2 Month Turnkey Launch',
+        text: 'SSO and HRIS roster sync get your branded employee benefit live within weeks.',
+      },
+    ],
+    calloutTitle: 'Designed for Tech, Finance & Professional Services',
+    calloutText:
+      'Differentiate your employer brand with a tangible circular-economy perk employees actually use—backed by quantifiable impact metrics.',
+    ctaLabel: 'Explore corporate benefits',
+    ctaInterest: 'Corporate ESG Benefit Program',
+  },
+};
+
+export default function IndustryTabs({
+  activeTab,
+  onTabChange,
+  onRequestDemo,
+}: IndustryTabsProps) {
+  const current = solutions[activeTab];
 
   return (
-    <section className="py-20 px-4 sm:px-6 lg:px-8 bg-slate-50">
+    <section id="solutions" className="py-24 px-4 sm:px-6 lg:px-8 bg-[#FAF9F6]">
       <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl sm:text-5xl font-bold text-slate-900 mb-4">Built for your needs</h2>
-          <p className="text-xl text-slate-600 max-w-2xl mx-auto">
-            Tailored solutions for government entities and corporations
-          </p>
-        </div>
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div className="max-w-2xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-800 mb-3">
+              Tailored Deployments
+            </p>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">
+              Built for public policy and corporate ESG.
+            </h2>
+          </div>
 
-        <div className="flex justify-center mb-8">
-          <div className="inline-flex bg-white rounded-lg shadow-md p-1">
+          <div
+            className="inline-flex bg-white border border-stone-200 rounded-xl p-1.5 shadow-sm self-start"
+            role="tablist"
+            aria-label="Solution sector"
+          >
             <button
-              onClick={() => setActiveTab('government')}
-              className={`flex items-center gap-2 px-8 py-3 rounded-lg font-semibold transition-all ${
+              role="tab"
+              aria-selected={activeTab === 'government'}
+              onClick={() => onTabChange('government')}
+              className={`flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold transition-all ${
                 activeTab === 'government'
-                  ? 'bg-emerald-600 text-white shadow-md'
-                  : 'text-slate-600 hover:text-slate-900'
+                  ? 'bg-[#0F3D2E] text-white shadow-sm'
+                  : 'text-slate-600 hover:text-slate-950'
               }`}
             >
-              <Building size={20} />
+              <Building size={17} />
               Government
             </button>
             <button
-              onClick={() => setActiveTab('corporate')}
-              className={`flex items-center gap-2 px-8 py-3 rounded-lg font-semibold transition-all ${
+              role="tab"
+              aria-selected={activeTab === 'corporate'}
+              onClick={() => onTabChange('corporate')}
+              className={`flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold transition-all ${
                 activeTab === 'corporate'
-                  ? 'bg-emerald-600 text-white shadow-md'
-                  : 'text-slate-600 hover:text-slate-900'
+                  ? 'bg-[#0F3D2E] text-white shadow-sm'
+                  : 'text-slate-600 hover:text-slate-950'
               }`}
             >
-              <Briefcase size={20} />
+              <Briefcase size={17} />
               Corporate
             </button>
           </div>
         </div>
 
-        <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12">
-          {activeTab === 'government' ? (
-            <div id="government">
-              <h3 className="text-3xl font-bold text-slate-900 mb-6">Government & Public Entities</h3>
-              <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-                Deploy EU-compliant repair voucher programs quickly and affordably while demonstrating measurable environmental impact.
-              </p>
-
-              <div className="grid md:grid-cols-2 gap-6 mb-8">
-                <div className="flex gap-3">
-                  <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                  <div>
-                    <h4 className="font-semibold text-slate-900 mb-1">Fast Deployment</h4>
-                    <p className="text-slate-600 text-sm">Launch in 2–3 months vs 12–18 months for custom builds</p>
-                  </div>
-                </div>
-
-                <div className="flex gap-3">
-                  <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                  <div>
-                    <h4 className="font-semibold text-slate-900 mb-1">Cost Effective</h4>
-                    <p className="text-slate-600 text-sm">60–70% cheaper than building custom infrastructure</p>
-                  </div>
-                </div>
-
-                <div className="flex gap-3">
-                  <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                  <div>
-                    <h4 className="font-semibold text-slate-900 mb-1">EU Compliance</h4>
-                    <p className="text-slate-600 text-sm">Meets Right to Repair Directive 2024/1799 requirements</p>
-                  </div>
-                </div>
-
-                <div className="flex gap-3">
-                  <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                  <div>
-                    <h4 className="font-semibold text-slate-900 mb-1">Measurable Impact</h4>
-                    <p className="text-slate-600 text-sm">Real-time CO₂ tracking and policy reporting tools</p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-emerald-50 rounded-xl p-6 border border-emerald-200">
-                <h4 className="font-semibold text-slate-900 mb-2">Proven Model</h4>
-                <p className="text-slate-700">
-                  Based on Austria's Reparaturbonus program that processed 33,000+ repairs and prevented 3,000+ tons of CO₂ emissions.
+        <div
+          id={current.id}
+          className="bg-white rounded-3xl border border-stone-200/90 shadow-sm overflow-hidden"
+        >
+          <div className="grid lg:grid-cols-12">
+            {/* Editorial visual column */}
+            <div className="lg:col-span-5 relative min-h-[280px] lg:min-h-full bg-stone-200">
+              <img
+                src={current.image}
+                alt={current.imageAlt}
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-950/15 to-transparent" />
+              <div className="absolute bottom-5 left-5 right-5 text-white">
+                <p className="text-xs uppercase tracking-[0.14em] text-emerald-200 font-semibold mb-1">
+                  {current.eyebrow}
                 </p>
+                <p className="text-sm text-white/95 font-medium">{current.imageCaption}</p>
               </div>
             </div>
-          ) : (
-            <div id="corporate">
-              <h3 className="text-3xl font-bold text-slate-900 mb-6">Corporate & B2B</h3>
-              <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-                Offer meaningful employee benefits while meeting CSRD reporting requirements with quantified circular economy impact.
+
+            {/* Content column */}
+            <div className="lg:col-span-7 p-8 sm:p-10 lg:p-12">
+              <h3 className="text-2xl sm:text-3xl font-bold text-slate-950 mb-4">
+                {current.title}
+              </h3>
+              <p className="text-base sm:text-lg text-slate-600 mb-8 leading-relaxed">
+                {current.subtitle}
               </p>
 
-              <div className="grid md:grid-cols-2 gap-6 mb-8">
-                <div className="flex gap-3">
-                  <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                  <div>
-                    <h4 className="font-semibold text-slate-900 mb-1">CSRD-Ready Reporting</h4>
-                    <p className="text-slate-600 text-sm">Automated CO₂ tracking in required formats for ESG disclosure</p>
+              <div className="grid sm:grid-cols-2 gap-5 mb-8">
+                {current.highlights.map((item) => (
+                  <div key={item.title} className="flex gap-3">
+                    <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <Check size={13} strokeWidth={2.5} />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-slate-950 text-sm mb-1">{item.title}</h4>
+                      <p className="text-slate-600 text-sm leading-relaxed">{item.text}</p>
+                    </div>
                   </div>
-                </div>
-
-                <div className="flex gap-3">
-                  <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                  <div>
-                    <h4 className="font-semibold text-slate-900 mb-1">Employee Engagement</h4>
-                    <p className="text-slate-600 text-sm">Authentic sustainability benefits that align with company values</p>
-                  </div>
-                </div>
-
-                <div className="flex gap-3">
-                  <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                  <div>
-                    <h4 className="font-semibold text-slate-900 mb-1">Zero Admin Overhead</h4>
-                    <p className="text-slate-600 text-sm">Turnkey solution managed entirely by Repair Wallet</p>
-                  </div>
-                </div>
-
-                <div className="flex gap-3">
-                  <Check className="text-emerald-600 flex-shrink-0 mt-1" size={20} />
-                  <div>
-                    <h4 className="font-semibold text-slate-900 mb-1">Quick Launch</h4>
-                    <p className="text-slate-600 text-sm">Deploy in 1–2 months with full HR system integration</p>
-                  </div>
-                </div>
+                ))}
               </div>
 
-              <div className="bg-blue-50 rounded-xl p-6 border border-blue-200">
-                <h4 className="font-semibold text-slate-900 mb-2">Perfect for Tech & Professional Services</h4>
-                <p className="text-slate-700">
-                  Companies with 500–5,000 employees looking to differentiate their benefits package and demonstrate authentic commitment to circular economy principles.
-                </p>
+              <div className="bg-[#FAF9F6] rounded-xl p-5 border border-stone-200/90 mb-7">
+                <h4 className="font-semibold text-slate-950 text-sm mb-1">
+                  {current.calloutTitle}
+                </h4>
+                <p className="text-sm text-slate-600 leading-relaxed">{current.calloutText}</p>
               </div>
+
+              <button
+                onClick={() => onRequestDemo(current.ctaInterest)}
+                className="inline-flex items-center gap-2 text-sm font-semibold text-[#0F3D2E] hover:text-emerald-700 transition-colors group"
+              >
+                {current.ctaLabel}
+                <ArrowRight
+                  size={16}
+                  className="group-hover:translate-x-1 transition-transform"
+                />
+              </button>
             </div>
-          )}
+          </div>
         </div>
       </div>
     </section>
