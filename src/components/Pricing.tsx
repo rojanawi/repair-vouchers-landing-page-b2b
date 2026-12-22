@@ -34,17 +34,17 @@ export default function Pricing({ onSelectPlan }: PricingProps) {
                 </span>
                 <span className="text-slate-500 text-sm ml-2">/ year</span>
                 <p className="text-xs text-slate-500 mt-1.5 font-mono-num">
-                  + CHF 0.20–0.50 per validated voucher
+                  + CHF 1.50–3.00 per validated claim (volume tiers available)
                 </p>
               </div>
 
               <ul className="space-y-3.5 mb-8">
                 {[
-                  'Full white-label portal & citizen mobile apps',
-                  '4-language receipt OCR + Zefix & VIES verification',
-                  'Automated fraud screening & budget controls',
-                  'Real-time CO₂e & regional policy dashboards',
-                  'EU/Swiss GDPR residency & procurement documentation',
+                  'Full white-label mobile-first web portal (PWA)',
+                  '4-language AI extraction + Zefix/VIES & line-item checks',
+                  'Anti-fraud, velocity scoring & manual audit queue',
+                  'Non-custodial ISO 20022 (pain.001) bank batch exports',
+                  'Swiss FADP/GDPR residency & IVöB-ready documentation',
                 ].map((item) => (
                   <li key={item} className="flex gap-3 text-sm text-slate-700">
                     <Check className="text-emerald-700 flex-shrink-0 mt-0.5" size={18} />
@@ -67,26 +67,26 @@ export default function Pricing({ onSelectPlan }: PricingProps) {
           <div className="bg-white rounded-3xl border border-stone-200/90 p-8 sm:p-10 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">
-                Enterprise ESG
+                People &amp; Sustainability
               </p>
               <h3 className="text-2xl font-bold text-slate-950 mb-3">Corporate Benefits</h3>
               <div className="pb-6 mb-6 border-b border-stone-100">
                 <span className="font-mono-num text-3xl sm:text-4xl font-bold text-slate-950">
-                  CHF 3K–15K
+                  CHF 800–4.5K
                 </span>
                 <span className="text-slate-500 text-sm ml-2">/ month</span>
                 <p className="text-xs text-slate-500 mt-1.5 font-mono-num">
-                  Scaled for 500–5,000+ employees
+                  Scaled for 200–5,000+ employees
                 </p>
               </div>
 
               <ul className="space-y-3.5 mb-8">
                 {[
-                  'Branded employee benefit portal & mobile app',
-                  'CSRD-ready Scope 3 CO₂e reporting exports',
-                  'HRIS roster sync & enterprise SSO support',
-                  'Instant receipt reimbursement with zero HR workload',
-                  'Dedicated customer success & launch communications kit',
+                  'Branded employee benefit portal (zero app-store friction)',
+                  'LCA-backed CO₂e dashboards & voluntary ESG exports',
+                  'Commuter bike/e-bike category for Scope 3 Cat 7 support',
+                  'Monthly payroll CSV export flagged for Lohnausweis review',
+                  'Dedicated onboarding & employee launch communications kit',
                 ].map((item) => (
                   <li key={item} className="flex gap-3 text-sm text-slate-700">
                     <Check className="text-emerald-700 flex-shrink-0 mt-0.5" size={18} />
@@ -117,8 +117,9 @@ export default function Pricing({ onSelectPlan }: PricingProps) {
               <span className="font-mono-num text-emerald-800">CHF 15K–30K</span>
             </h3>
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Validate citizen or employee adoption, verify OCR accuracy on local receipts, and
-              present real CO₂ results to stakeholders before committing to an annual rollout.
+              Validate citizen or employee adoption, verify extraction accuracy on local receipts,
+              and present real CO₂e results—well below Swiss IVöB direct-award thresholds
+              (&lt;CHF 150K) before committing to an annual rollout.
             </p>
           </div>
           <button

@@ -20,25 +20,26 @@ corporations to launch receipt-based repair & second-hand voucher programs
 in 2–3 months instead of 12–18 months of custom software development.
 
 2. HOW IT WORKS
-- Zero Shop Integration: Citizens/employees pay any registered repair shop
-  directly and upload their receipt via web or mobile.
-- AI Receipt Validation: 4-language OCR (DE, FR, IT, EN) with 95%+ extraction
-  accuracy, automated Zefix (CH) & VIES (EU) merchant verification, and
-  duplicate-claim fraud screening.
-- Automated Payout & ESG Ledger: Instant reimbursement via Stripe or SEPA/CH
-  bank rails with real-time CO2e avoidance dashboards (CSRD-ready).
+- Zero Shop Integration: Citizens/employees pay any local repair shop
+  directly (incl. sole proprietors without VAT IDs) and upload their receipt.
+- AI Receipt Validation: 4-language extraction (DE, FR, IT, EN) with 95%+
+  target accuracy, Zefix/VIES & line-item repair checks, duplicate hashing,
+  and anti-collusion velocity scoring.
+- Non-Custodial Payout Exports: Bank-ready ISO 20022 (pain.001) XML batches
+  for municipalities and monthly payroll CSVs for corporate HR—client funds
+  stay 100% in the client's own account.
 
 3. PROVEN PRECEDENT
-Modeled on the success of Austria's Reparaturbonus (33,000+ repairs processed,
-3,000+ tons of CO2 prevented, 80% repair shop satisfaction) and aligned with
-EU Right to Repair Directive 2024/1799.
+Informed by Austria's Reparaturbonus (>1.5M vouchers redeemed 2022-2025) and
+Thuringia, Germany (33,288 repairs, 2,971 tons CO2e avoided), solving the
+shop-density bottleneck observed in closed-loop municipal pilots.
 
 4. TYPICAL ENGAGEMENT
-- 3-Month Pilot Program: CHF 15K–30K
-- Government & Public Annual License: CHF 30K–100K/yr + CHF 0.20–0.50/voucher
-- Corporate ESG Benefit Program: CHF 3K–15K/month
+- 3-Month Pilot Program: CHF 15K-30K (under Swiss IVöB <CHF 150K direct award)
+- Government & Public Annual License: CHF 30K-100K/yr + CHF 1.50-3.00/validated claim
+- Corporate Benefits Program: CHF 800-4.5K/month (200-5,000+ employees)
 
-Contact: Book a tailored 30-minute walkthrough at repairwallet.example
+Contact: Book a tailored 30-minute walkthrough at repairwallet.ch
 `;
     const blob = new Blob([briefText], { type: 'text/plain;charset=utf-8' });
     const url = URL.createObjectURL(blob);
@@ -64,7 +65,7 @@ Contact: Book a tailored 30-minute walkthrough at repairwallet.example
         <div className="p-6 sm:p-8 border-b border-stone-200 flex items-start justify-between gap-4 bg-[#FAF9F6]">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-emerald-800 mb-1.5">
-              Executive Brief · 2026
+              Executive Brief · 2027
             </p>
             <h3 id="one-pager-title" className="text-2xl font-bold text-slate-950">
               Repair Wallet Infrastructure Overview
@@ -81,8 +82,9 @@ Contact: Book a tailored 30-minute walkthrough at repairwallet.example
 
         <div className="p-6 sm:p-8 space-y-6 text-sm text-slate-600">
           <p className="text-base text-slate-700 leading-relaxed">
-            Repair Wallet provides turnkey, white-label software for public and corporate repair
-            subsidy programs—eliminating custom IT builds and repair-shop onboarding friction.
+            Repair Wallet provides turnkey, non-custodial white-label software for public and
+            corporate repair subsidy programs—eliminating custom IT builds and shop-onboarding
+            bottlenecks.
           </p>
 
           <div className="grid sm:grid-cols-3 gap-4">
@@ -96,18 +98,18 @@ Contact: Book a tailored 30-minute walkthrough at repairwallet.example
             </div>
             <div className="bg-[#FAF9F6] rounded-xl p-4 border border-stone-200/80">
               <div className="font-mono-num text-xl font-bold text-slate-950">EU / CH</div>
-              <div className="text-xs text-slate-500 mt-1">GDPR &amp; CSRD compliant</div>
+              <div className="text-xs text-slate-500 mt-1">GDPR &amp; FADP compliant</div>
             </div>
           </div>
 
           <div className="space-y-3">
             <h4 className="font-bold text-slate-950 text-base">Core Capabilities Included</h4>
             {[
-              'Multilingual AI OCR (DE / FR / IT / EN) with 95%+ extraction accuracy',
-              'Automated Zefix (Switzerland) and VIES (EU) merchant registry checks',
-              'Duplicate-receipt & anomaly fraud rules engine before payout',
-              'Direct reimbursement via Stripe or Swiss/SEPA bank payment rails',
-              'Category-level CO₂e calculation and one-click CSRD / policy exports',
+              'Multilingual AI receipt extraction (DE / FR / IT / EN) with 95%+ target accuracy',
+              'Zefix/VIES + local directory & line-item checks (covers small shops without VAT IDs)',
+              'Duplicate hashing, velocity & anti-collusion fraud engine before payout export',
+              'Non-custodial ISO 20022 (pain.001) bank batches & HR payroll CSV exports',
+              'Transparent LCA-backed CO₂e avoidance dashboards & CSV/PDF policy exports',
             ].map((item, idx) => (
               <div key={idx} className="flex items-start gap-2.5">
                 <CheckCircle2 size={17} className="text-emerald-700 flex-shrink-0 mt-0.5" />

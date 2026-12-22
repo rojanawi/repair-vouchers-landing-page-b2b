@@ -11,16 +11,16 @@ const steps = [
   {
     number: '02',
     icon: ShieldCheck,
-    title: 'Automated registry & fraud verification',
+    title: 'Automated registry, line-item & fraud checks',
     description:
-      'Repair Wallet cross-checks the business against Zefix (Switzerland) and VIES (EU), verifies repair-category eligibility, and flags duplicate uploads or anomalous claims before funds move.',
+      'Repair Wallet verifies eligible repair line items alongside Zefix/VIES and local business directories (including small independent workshops without VAT IDs), while flagging duplicates and anomalous claims.',
   },
   {
     number: '03',
     icon: Banknote,
-    title: 'Instant payout & real-time CO₂ ledger',
+    title: 'Non-custodial payout export & live CO₂e ledger',
     description:
-      'Approved claims reimburse the user automatically via SEPA/Swiss bank rails or Stripe while updating your program budget burn and CSRD-compliant CO₂ impact dashboard in real time.',
+      'Approved claims export as ISO 20022 (pain.001) bank batch files for municipalities or monthly payroll files for employers—keeping 100% of funds in your own account alongside transparent CO₂e dashboards.',
   },
 ];
 

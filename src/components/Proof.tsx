@@ -3,21 +3,21 @@ import { Award, TrendingUp, Users } from 'lucide-react';
 const metrics = [
   {
     icon: Users,
-    value: '33,000+',
-    label: 'Repairs processed',
-    detail: 'Validated consumer claims across local independent repair shops',
+    value: '1.5M+',
+    label: 'Vouchers in Austria',
+    detail: 'Reparaturbonus proved mass consumer willingness to repair when subsidized',
   },
   {
     icon: TrendingUp,
-    value: '3,000+ t',
-    label: 'CO₂e prevented',
-    detail: 'Measured lifecycle emissions avoided by extending product life',
+    value: '2,970+ t',
+    label: 'CO₂e avoided in Thuringia',
+    detail: 'Measured across 33,288 subsidized repairs in Germany’s pioneer regional scheme',
   },
   {
     icon: Award,
-    value: '80%',
-    label: 'Shop satisfaction',
-    detail: 'High artisan adoption with zero commission or payment delay',
+    value: '100%',
+    label: 'Day-one shop coverage',
+    detail: 'Open-loop receipt validation removes the partner-registration bottleneck',
   },
 ];
 
@@ -31,20 +31,21 @@ export default function Proof() {
               Field-Validated Blueprint
             </p>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
-              Proven at national scale in Europe.
+              Proven demand. Open-loop reach.
             </h2>
           </div>
 
           <div className="lg:col-span-7 space-y-4 text-emerald-100/90 text-base sm:text-lg leading-relaxed">
             <p>
               Austria&apos;s nationwide <strong className="text-white font-semibold">Reparaturbonus</strong>{' '}
-              proved that voucher-backed repair incentives shift consumer behavior at scale while
-              channeling direct revenue to independent local repair workshops.
+              and Germany&apos;s regional <strong className="text-white font-semibold">Thuringia</strong>{' '}
+              pilot proved that repair vouchers shift consumer behavior at scale—while recent
+              closed-loop city schemes highlighted how pre-registering shops creates neighborhood gaps.
             </p>
             <p>
-              Repair Wallet productizes this model into a modern white-label platform—giving
-              Swiss cantons, EU municipalities, and enterprise ESG teams the same impact in a
-              fraction of the time and budget.
+              Repair Wallet combines proven incentive economics with open-loop receipt validation
+              and strong fraud controls—giving Swiss cantons, EU municipalities, and employers
+              day-one coverage without custom IT builds.
             </p>
           </div>
         </div>

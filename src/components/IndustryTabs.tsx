@@ -13,66 +13,66 @@ const solutions = {
     eyebrow: 'Municipalities, Cantons & Ministries',
     title: 'Government & Public Programs',
     subtitle:
-      'Deploy EU-compliant repair and second-hand subsidy schemes quickly and affordably while backing local craft businesses and demonstrating measurable climate outcomes.',
+      'Deploy open-loop repair and second-hand subsidy schemes quickly and affordably—backing every local craft business from day one while keeping public funds in your own treasury.',
     image: './images/gov-city.jpg',
     imageAlt: 'Sunlit European neighborhood street with a local bicycle and appliance repair studio',
     imageCaption: 'Supports independent neighborhood repair shops with zero POS integration.',
     highlights: [
       {
         title: 'Fast Deployment',
-        text: 'Launch in 2–3 months vs. 12–18 months for custom public-sector tenders.',
+        text: 'Launch in 2–3 months vs. 12–18 months for custom public-sector portals.',
       },
       {
         title: '60–70% Lower Total Cost',
-        text: 'Shared battle-tested infrastructure avoids bespoke engineering and maintenance.',
+        text: 'Shared infrastructure avoids bespoke engineering; pilots stay under IVöB direct-award limits.',
       },
       {
-        title: 'EU Directive 2024/1799 Ready',
-        text: 'Directly supports national & municipal Right to Repair circularity mandates.',
+        title: 'Swiss USG 20.433 & EU R2R Aligned',
+        text: 'Supports Swiss circular economy policy and post-2026 EU Right to Repair initiatives.',
       },
       {
-        title: 'Transparent Policy Reporting',
-        text: 'Live budget burn, regional distribution, and CO₂ avoidance dashboards for council review.',
+        title: 'Non-Custodial Treasury Control',
+        text: 'Exports ISO 20022 (pain.001) bank batches plus live budget burn and CO₂e dashboards.',
       },
     ],
-    calloutTitle: 'Built on the Austrian Reparaturbonus blueprint',
+    calloutTitle: 'Solving the shop-density bottleneck seen in closed-loop pilots',
     calloutText:
-      'Receipt-based reimbursement scales cleanly across cities and cantons—33,000+ repairs processed and 3,000+ tons of CO₂ prevented in Austria.',
+      'Austria’s Reparaturbonus (>1.5M vouchers) and Thuringia (33,288 repairs, 2,971 t CO₂e) proved demand, while closed-loop city portals with ~50 registered shops struggled to cover every district. Open-loop receipt validation covers 100% of local shops on day one.',
     ctaLabel: 'Discuss a public-sector pilot',
     ctaInterest: 'Government / Municipal Program',
   },
   corporate: {
     id: 'corporate',
-    eyebrow: 'HR, People & Sustainability Teams',
-    title: 'Corporate ESG & Employee Benefits',
+    eyebrow: 'People, HR & Sustainability Teams',
+    title: 'Corporate Benefits & Circular Impact',
     subtitle:
-      'Give employees an authentic annual repair & second-hand allowance that builds everyday sustainability habits while generating verified data for CSRD reporting.',
+      'Give employees an authentic annual repair & second-hand allowance that strengthens employer brand while generating transparent, voluntary CO₂e impact data.',
     image: './images/workplace-team.jpg',
     imageAlt: 'Colleagues in a sunlit European timber office with a freshly repaired laptop and headphones',
-    imageCaption: 'High-engagement green perk for 500–5,000+ employee organizations.',
+    imageCaption: 'High-engagement green perk for 200–5,000+ employee organizations.',
     highlights: [
       {
-        title: 'CSRD-Ready ESG Disclosure',
-        text: 'Automated Scope 3 avoidance tracking exported directly in audit-ready formats.',
+        title: 'Transparent Voluntary Impact Reporting',
+        text: 'LCA-backed CO₂e avoidance exports plus commuter bike/e-bike tracking supporting Scope 3 commuting goals.',
       },
       {
         title: 'Authentic Employee Engagement',
         text: 'Practical benefit covering laptops, bikes, appliances, footwear, and clothing.',
       },
       {
-        title: 'Zero HR Admin Overhead',
-        text: 'Receipt validation, fraud checks, and employee reimbursements run automatically.',
+        title: 'Monthly Payroll-Ready Exports',
+        text: 'Automated validation with payroll CSV exports flagged cleanly for Swiss Lohnausweis review.',
       },
       {
         title: '1–2 Month Turnkey Launch',
-        text: 'SSO and HRIS roster sync get your branded employee benefit live within weeks.',
+        text: 'Mobile-first web portal gets your branded employee benefit live within weeks.',
       },
     ],
     calloutTitle: 'Designed for Tech, Finance & Professional Services',
     calloutText:
-      'Differentiate your employer brand with a tangible circular-economy perk employees actually use—backed by quantifiable impact metrics.',
+      'Differentiate your employer brand with a tangible circular-economy perk employees actually use—additive to lunch/leisure platforms like Swibeco or Ben.',
     ctaLabel: 'Explore corporate benefits',
-    ctaInterest: 'Corporate ESG Benefit Program',
+    ctaInterest: 'Corporate Circular Benefit Program',
   },
 };
 

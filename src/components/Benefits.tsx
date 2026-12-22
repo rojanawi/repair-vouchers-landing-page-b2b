@@ -13,21 +13,21 @@ const benefits = [
     metric: '100%',
     title: 'Zero Shop Integration',
     description:
-      'Works with every licensed repair shop and second-hand store from day one—no POS hardware, no merchant onboarding bottleneck.',
+      'Works with every local repair shop and second-hand store from day one—no shop pre-registration bottleneck, no POS hardware.',
   },
   {
     icon: Shield,
-    metric: 'GDPR',
+    metric: 'FADP / GDPR',
     title: 'Built-in Compliance',
     description:
-      'Automated Zefix & VIES business checks, duplicate-receipt detection, and EU/Swiss data residency by design.',
+      'Non-custodial payouts, line-item & registry checks, duplicate-receipt detection, and Swiss/EU data residency by design.',
   },
   {
     icon: BarChart3,
-    metric: 'CSRD',
-    title: 'Audit-Ready CO₂ Ledger',
+    metric: 'CO₂e',
+    title: 'Transparent CO₂e Ledger',
     description:
-      'Every validated repair automatically logs category-specific carbon savings for policy briefings and ESG filings.',
+      'Every validated repair logs methodology-backed lifecycle carbon avoidance for council briefings and voluntary ESG reports.',
   },
 ];
 

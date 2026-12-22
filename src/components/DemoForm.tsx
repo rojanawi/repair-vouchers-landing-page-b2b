@@ -58,9 +58,9 @@ export default function DemoForm({ initialInterest }: DemoFormProps) {
               See Repair Wallet running with real Swiss &amp; EU receipts.
             </h2>
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed mb-8">
-              In a 30-minute tailored session, we&apos;ll walk through receipt OCR extraction,
-              Zefix/VIES merchant validation, fraud controls, and CSRD reporting—plus scope a pilot
-              budget for your organization.
+              In a 30-minute tailored session, we&apos;ll walk through receipt extraction,
+              merchant &amp; line-item checks, fraud controls, non-custodial payout exports, and
+              CO₂e reporting—plus scope a pilot budget for your organization.
             </p>
 
             <div className="space-y-5 pt-6 border-t border-stone-200">
@@ -82,7 +82,7 @@ export default function DemoForm({ initialInterest }: DemoFormProps) {
                 </div>
                 <div>
                   <h3 className="font-semibold text-slate-950 text-sm">
-                    Procurement &amp; GDPR pack included
+                    IVöB Procurement &amp; FADP/GDPR pack included
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 mt-0.5">
                     Receive architecture overview, DPA summary, and pilot pricing sheet after the call.

@@ -5,12 +5,17 @@ const faqs = [
   {
     question: 'Who pays for the repairs?',
     answer:
-      'Your organization (government or corporation) funds the voucher program budget. Users receive reimbursements up to the rules you configure (for example, 50% of repair costs up to CHF 200). Repair shops are paid directly by the customer at the counter, and Repair Wallet reimburses the user.',
+      'Your organization (government or corporation) keeps 100% of its voucher budget in its own bank account. Users pay the repair shop directly, upload their receipt, and Repair Wallet exports ISO 20022 (pain.001) bank batches for municipalities or monthly payroll CSVs for employers—completely non-custodial.',
   },
   {
     question: 'Do local repair shops need to sign up or install software?',
     answer:
-      'No. That is the core advantage of the receipt-based model: shops receive full payment immediately from customers with zero commission, zero delayed settlements, and zero POS integration. Every licensed repair business in your region works from day one.',
+      'No. That is the core advantage of the open-loop receipt model: shops receive full payment immediately with zero commission, zero delayed settlements, and zero POS integration. Small independent workshops (even below VAT/Zefix thresholds) are covered from day one.',
+  },
+  {
+    question: 'How do you prevent fake or duplicate receipts without pre-registered shops?',
+    answer:
+      'Every submission passes through multi-layer checks: image & text hashing to block duplicates, AI line-item verification separating repair labor/parts from new retail goods, per-citizen/employee caps, merchant-velocity collusion scoring, and a human review queue for flagged or sampled claims.',
   },
   {
     question: 'Is the platform GDPR and Swiss FADP compliant?',
@@ -18,14 +23,14 @@ const faqs = [
       'Yes. Repair Wallet is engineered GDPR- and Swiss FADP-native with data minimization, encrypted storage in EU/Swiss data centers, explicit user consent flows, and standard Data Processing Agreements (DPAs) ready for procurement review.',
   },
   {
-    question: 'Can we white-label the portal and mobile app?',
+    question: 'Can we white-label the portal and mobile experience?',
     answer:
-      'Yes. We configure your domain, logo, color palette, email templates, and mobile branding so citizens or employees interact exclusively with your municipal or corporate program identity.',
+      'Yes. We configure your domain, logo, color palette, email templates, and mobile-first web portal (PWA) so citizens or employees interact exclusively with your municipal or corporate program identity.',
   },
   {
     question: 'Which countries and languages are supported?',
     answer:
-      'We verify merchants automatically via Zefix (Switzerland) and VIES (EU), and our receipt OCR supports German, French, Italian, and English out of the box—with straightforward expansion to additional European registers.',
+      'We verify registered merchants via Zefix (Switzerland) and VIES (EU), plus support small sole-proprietor workshops below VAT thresholds via local directory and line-item verification. Receipt extraction supports German, French, Italian, and English out of the box.',
   },
   {
     question: 'How quickly can we launch?',

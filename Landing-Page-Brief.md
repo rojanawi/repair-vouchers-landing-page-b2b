@@ -1,20 +1,20 @@
 # Landing Page Brief — Repair Wallet (Repair Voucher Infrastructure)
 
-**Last Updated**: 2025-11-30
+**Last Updated**: 2026-12-22
 **Owner**: Content & Outreach Agent
-**Status**: Ready for implementation
+**Status**: Synced with hardened Founder OS
 
 ---
 
 ## 1) Purpose & KPIs
 
 Primary Purpose:
-- Convert target visitors (government decision makers, municipal program leads, and corporate HR/ESG leads) into demo requests or pilot conversations.
+- Convert target visitors (government decision makers, municipal program leads, and corporate People/HR & Sustainability leads) into demo requests or pilot conversations.
 
 Secondary Purposes:
-- Educate on the product vision and features
+- Educate on the open-loop, non-custodial product model
 - Collect leads for pilot outreach (demo / pilot signups)
-- Offer a downloadable one-pager for decision makers
+- Offer a downloadable executive brief for decision makers
 
 Success Metrics (Measure on launch day and ongoing):
 - Demo Booking Rate (primary CTA) — target 2-5%
@@ -34,15 +34,15 @@ Primary Personas (from repository):
 - C2: Head of People / HR Director (Corporate)
 
 Key Messaging Priorities (hierarchy):
-1. Mission + Vision: "Infrastructure layer for circular economy programs"
-2. Value proposition: Launch repair voucher programs quickly, securely, and with CO₂ tracking
-3. Cost & speed benefit: 60–70% cheaper than custom builds; launch in weeks, not years
-4. Proof points: Austrian Reparaturbonus as a benchmark and early pilot mentions
-5. CTA: Book demo / Request pilot, plus Download one-pager
+1. Mission + Vision: "Open-loop, non-custodial infrastructure layer for circular economy voucher programs"
+2. Value proposition: Launch repair voucher programs across 100% of local workshops on day one—no shop pre-registration bottleneck
+3. Cost, speed & procurement fit: 60–70% cheaper than custom builds; launch in 2–3 months; pilots CHF 15K–30K (under Swiss IVöB `<CHF 150K` direct-award limit)
+4. Proof points: Austria Reparaturbonus (**>1.5M vouchers**, 2022–2025) & Thuringia, Germany (**33,288 repairs, 2,971 t CO₂e avoided**); lessons from closed-loop shop-density friction in city portals
+5. CTA: Book demo / Request pilot, plus Download executive brief
 
 Tone & Voice:
 - Professional, evidence-driven, concise, and mission-aligned (not overly salesy)
-- Focus on policy & compliance language for government and ESG/employee engagement for corporate
+- Focus on Swiss `USG 20.433` / EU R2R post-2026 policy & non-custodial `pain.001` treasury control for government; authentic employee engagement, voluntary LCA CO₂e impact, commuter bike/e-bike support, and `Lohnausweis`-ready payroll exports for corporate
 
 ---
 
@@ -51,89 +51,90 @@ Tone & Voice:
 (We'll provide content blocks and short example copy below. Follow the order for the page.)
 
 1. Header (sticky)
-   - Logo (top-left), Main nav: Product, Government, Corporate, Pricing (teaser), Resources, Book Demo (CTA)
+   - Logo (top-left), Main nav: How it works, Platform, Government, Corporate, Pricing, Book a Demo (CTA)
    - Secondary language selector (EN + DE + FR) — add when translations ready
 
 2. Hero Section (above the fold)
    - Headline (H1)
-     - Primary: "Launch repair and second-hand voucher programs in weeks, not years"
+     - Primary: "Launch repair voucher programs in weeks, not years."
    - Supporting subheadline
-     - Example: "White-label infrastructure for governments & corporations — AI-driven receipt validation, fraud prevention, and real-time CO₂ reporting."
-   - Primary CTA: "Book a demo" (primary) — Sufficient event tracking (ga/event)
-   - Secondary CTA: "Download one-pager" (secondary)
-   - Hero visual: Dashboard screenshot, a short looping video, or illustration showing 3-step flow (claim → validate → reimburse)
+     - "White-label receipt reimbursement infrastructure for governments and corporations—with AI receipt validation, merchant & line-item verification, fraud prevention, and transparent CO₂e impact reporting."
+   - Primary CTA: "Book a demo"
+   - Secondary CTA: "Read executive brief"
+   - Hero visual: Interactive sample claim verification showcase
 
-3. High-level Benefits (3-4 bullets with icons)
-   - Quick deploy (2–3 months vs custom builds)
-   - Built-in compliance & fraud prevention
-   - Zero integration to start: Any shop works
-   - Real-time CO₂ impact & reporting
+3. High-level Benefits (4 bullets with icons)
+   - Rapid deployment (2–3 months vs custom builds)
+   - Zero shop integration (100% local shop coverage day one)
+   - Built-in compliance (FADP / GDPR, non-custodial payouts, fraud checks)
+   - Transparent CO₂e ledger (LCA-backed avoidance figures)
 
 4. How it Works (3-step illustrated flow)
-   - Step 1: User uploads a receipt (OCR) — example icon screenshot
-   - Step 2: Platform validates and prevents fraud — animated flow or short text
-   - Step 3: Instant reimbursement + CO₂ tracking in dashboard
+   - Step 1: User uploads a receipt (4-language AI extraction)
+   - Step 2: Automated registry, line-item & fraud checks (incl. sole proprietors without VAT IDs)
+   - Step 3: Non-custodial payout export (`pain.001` XML / payroll CSV) + live CO₂e ledger
 
-5. Features & Capabilities (brief tiles with links to deeper specs)
-   - Receipt Upload & OCR (F-001)
-   - Business Verification (F-002)
-   - Fraud Detection (F-003)
-   - Automated Reimbursement (F-004)
-   - Admin Dashboard & CO₂ reporting (F-005, F-007)
-   - Mobile app (F-006)
+5. Features & Capabilities
+   - Multilingual Receipt Extraction (F-001)
+   - Merchant & Line-Item Verification (F-002)
+   - Fraud & Duplicate Screening (F-003)
+   - Non-Custodial Payout Exports — ISO 20022 `pain.001` & Payroll CSV (F-004)
+   - Program Admin Console (F-005)
+   - White-Label Mobile Web Portal / PWA (F-006)
+   - Policy & Voluntary ESG CO₂e Reporting (F-007)
 
-6. Industry Pages / Use Cases (two target tabs or switchers)
-   - Government — fast deployment, compliance, measurable impact
-   - Corporate — employee benefits, CSR, CSRD-ready reporting
+6. Industry Pages / Use Cases (two target tabs)
+   - Government — fast deployment, Swiss `USG 20.433` & EU R2R alignment, non-custodial `pain.001`, open-loop coverage
+   - Corporate — employee benefits, voluntary LCA CO₂e impact, commuter bike/e-bike support, `Lohnausweis`-ready payroll exports
 
 7. Proof & Evidence Section
-   - Case Study callout: Austrian Reparaturbonus
-   - Metrics: Proven model (redemptions, CO₂ prevented)—use conservative/verified stats only
-   - Logos/partners (if any; otherwise placeholders)
+   - Austria Reparaturbonus (`>1.5M vouchers`, 2022–2025)
+   - Thuringia, Germany (`2,970+ t CO₂e avoided` across `33,288 repairs`)
+   - Open-loop day-one shop coverage (`100%`)
 
 8. Pricing Teaser / Pilot Offer
-   - High-level price range and example pilot offer (e.g., 3-month pilot, CHF 15K-30K) — include contact form for pilot
+   - Government: CHF 30K–100K/yr + CHF 1.50–3.00/validated claim
+   - Corporate: CHF 800–4.5K/month (200–5,000+ employees)
+   - 3-month Pilot: CHF 15K–30K (under Swiss IVöB `<CHF 150K` direct-award threshold)
 
-9. FAQs (top regulatory or implementation questions)
-   - Who pays? How do shops get reimbursed? GDPR & data handling answer (link to privacy)
-   - Customization (white-label) options
+9. FAQs (top regulatory, fraud, custody & implementation questions)
+   - Non-custodial payouts; zero shop signup; preventing fake/duplicate receipts without pre-registered shops; GDPR & Swiss FADP; white-label PWA; small workshops without VAT IDs; launch timeline
 
 10. Footer
-    - Links: Privacy, Terms, Support, Contact, LinkedIn, GitHub
-    - Footer CTA: "Book a demo" or newsletter sign-up
+    - Links: How it works, Capabilities, Pricing, Executive Brief, Government, Corporate Benefits, Book a Demo
+    - Compliance: GDPR & Swiss FADP Native, Swiss USG 20.433 & EU R2R Aligned, Non-Custodial ISO 20022 Payouts
 
 ---
 
 ## 4) Copy — Examples & Variations (for A/B testing)
 
 Hero Headline Options (A/B):
-- "Launch repair and second-hand voucher programs in weeks, not years"
-- "Turn receipt uploads into verified repair vouchers with CO₂ reporting"
+- "Launch repair voucher programs in weeks, not years."
+- "Open-loop repair vouchers—100% of local shops covered on day one."
 
 Hero Subheading Options (A/B):
-- "White-label platform for governments & corporations — AI receipt OCR, fraud prevention, and real-time CO₂ dashboards"
-- "Deploy a government-grade repair voucher program quickly and affordably, with measurable climate impact"
+- "White-label receipt reimbursement infrastructure for governments & corporations—AI validation, fraud prevention, and non-custodial payouts"
+- "Deploy a municipal-grade repair voucher program quickly and affordably, with transparent LCA-backed CO₂e reporting"
 
 Primary CTA Options:
 - Book a demo
 - Request pilot
-- Talk to Sales
 
 Secondary CTA Options:
-- Download one-pager
+- Read executive brief
 - View pricing
 
 Benefit copy (short bullets):
 - "Deploy in 2–3 months; 60–70% cheaper than custom builds"
-- "Works with any repair shop — no integrations required"
-- "Automated fraud detection and business verification"
-- "Real-time CO₂ insights for policy and ESG reporting"
+- "Works with any local repair shop — no pre-registration bottleneck"
+- "Non-custodial ISO 20022 (pain.001) & HR payroll CSV exports"
+- "Transparent LCA-backed CO₂e insights for policy and voluntary ESG reporting"
 
 Feature snippets (short):
-- Receipt OCR (4 languages), 95%+ training target
-- Business verification (Zefix / VIES)
-- Fraud rules engine detects duplicates and unusual patterns
-- Automated payouts through Stripe / bank rails
+- Multilingual AI receipt extraction (4 languages), 95%+ target accuracy
+- Zefix/VIES + local directory & line-item repair checks (handles sole proprietors without VAT IDs)
+- Fraud engine detects duplicates, new-goods slips, and merchant velocity anomalies
+- Non-custodial payout exports (ISO 20022 `pain.001` XML / payroll CSV)
 
 ---
 

@@ -65,8 +65,8 @@ export default function Hero({ onBookDemo, onOpenOnePager }: HeroProps) {
 
             <p className="text-lg sm:text-xl text-slate-600 mb-9 leading-relaxed max-w-xl">
               White-label receipt reimbursement infrastructure for governments and corporations—with
-              AI receipt validation, Zefix &amp; VIES merchant verification, fraud prevention, and
-              audit-ready CO₂ reporting.
+              AI receipt validation, merchant &amp; line-item verification, fraud prevention, and
+              transparent CO₂e impact reporting.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3.5 items-stretch sm:items-center mb-10">

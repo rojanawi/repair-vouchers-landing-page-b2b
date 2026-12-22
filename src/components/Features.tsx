@@ -18,24 +18,24 @@ const features = [
   },
   {
     icon: Building2,
-    title: 'Zefix & VIES Verification',
-    tag: 'Registry API',
+    title: 'Merchant & Line-Item Verification',
+    tag: 'Zefix · VIES · AI',
     description:
-      'Automated real-time verification against Swiss commercial registers and EU VAT databases confirms legitimate repair businesses.',
+      'Verifies both registered firms and small independent workshops without VAT IDs, while separating genuine repair labor/parts from new retail goods.',
   },
   {
     icon: AlertTriangle,
     title: 'Fraud & Duplicate Screening',
     tag: 'Risk Engine',
     description:
-      'Image hashing, per-citizen budget caps, and merchant anomaly scoring stop duplicate submissions before funds leave your account.',
+      'Image hashing, per-citizen budget caps, and merchant anomaly scoring stop duplicate or collusive submissions before payout export.',
   },
   {
     icon: CreditCard,
-    title: 'Automated Reimbursements',
-    tag: 'Stripe & SEPA',
+    title: 'Non-Custodial Payout Exports',
+    tag: 'ISO 20022 · Payroll',
     description:
-      'Trigger instant consumer payouts through Swiss bank rails, SEPA transfers, or Stripe without requiring shops to change how they bill.',
+      'Exports ISO 20022 (pain.001) bank batches for municipalities and monthly HR payroll CSVs—keeping client funds completely off Repair Wallet’s balance sheet.',
   },
   {
     icon: LayoutDashboard,
@@ -46,17 +46,17 @@ const features = [
   },
   {
     icon: Smartphone,
-    title: 'White-Label Citizen & Employee App',
-    tag: 'iOS · Android · Web',
+    title: 'White-Label Citizen & Employee Portal',
+    tag: 'Mobile Web · PWA',
     description:
-      'Fully branded web and mobile experience carrying your municipal coat of arms or corporate identity—not Repair Wallet branding.',
+      'Fully branded mobile-first web experience carrying your municipal coat of arms or corporate identity—zero app-store download friction.',
   },
   {
     icon: BarChart3,
-    title: 'CSRD & Policy CO₂ Reporting',
+    title: 'Policy & Voluntary ESG CO₂e Reporting',
     tag: 'Audit-Ready',
     description:
-      'Translate every repaired laptop, appliance, bicycle, or garment into standardized CO₂e avoidance figures ready for council or ESG filings.',
+      'Translate every repaired laptop, appliance, commuter bicycle, or garment into transparent LCA-backed CO₂e avoidance figures for council or voluntary ESG reports.',
   },
 ];
 
@@ -74,8 +74,8 @@ export default function Features() {
             </h2>
           </div>
           <p className="text-base sm:text-lg text-slate-600 max-w-md">
-            Built specifically for European public procurement standards and corporate ESG audit
-            requirements.
+            Built specifically for European public procurement standards and corporate sustainability
+            &amp; HR workflows.
           </p>
         </div>
 
@@ -137,8 +137,8 @@ export default function Features() {
                 {isWide && (
                   <div className="mt-6 lg:mt-0 flex-shrink-0 grid grid-cols-2 gap-4 bg-white/10 rounded-xl p-4 border border-white/15">
                     <div>
-                      <div className="font-mono-num text-xl sm:text-2xl font-bold text-white">Scope 3</div>
-                      <div className="text-xs text-emerald-200 mt-0.5">Lifecycle factors</div>
+                      <div className="font-mono-num text-xl sm:text-2xl font-bold text-white">LCA-Backed</div>
+                      <div className="text-xs text-emerald-200 mt-0.5">CO₂e avoidance factors</div>
                     </div>
                     <div>
                       <div className="font-mono-num text-xl sm:text-2xl font-bold text-white">CSV / PDF</div>

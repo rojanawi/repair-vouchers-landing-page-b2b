@@ -102,7 +102,7 @@ export default function Footer({
                   onClick={() => onSelectSolution('corporate')}
                   className="text-slate-400 hover:text-white transition-colors"
                 >
-                  Corporate ESG
+                  Corporate Benefits
                 </button>
               </li>
               <li>
@@ -120,8 +120,8 @@ export default function Footer({
             <h4 className="font-semibold text-sm text-white mb-4">Compliance &amp; Trust</h4>
             <ul className="space-y-2.5 text-sm text-slate-400">
               <li>GDPR &amp; Swiss FADP Native</li>
-              <li>EU Right to Repair 2024/1799</li>
-              <li>CSRD Scope 3 Export Ready</li>
+              <li>Swiss USG 20.433 &amp; EU R2R Aligned</li>
+              <li>Non-Custodial ISO 20022 Payouts</li>
             </ul>
           </div>
         </div>
