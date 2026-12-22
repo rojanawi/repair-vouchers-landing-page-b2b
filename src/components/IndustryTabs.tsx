@@ -14,7 +14,7 @@ const solutions = {
     title: 'Government & Public Programs',
     subtitle:
       'Deploy EU-compliant repair and second-hand subsidy schemes quickly and affordably while backing local craft businesses and demonstrating measurable climate outcomes.',
-    image: '/images/gov-city.jpg',
+    image: './images/gov-city.jpg',
     imageAlt: 'Sunlit European neighborhood street with a local bicycle and appliance repair studio',
     imageCaption: 'Supports independent neighborhood repair shops with zero POS integration.',
     highlights: [
@@ -47,7 +47,7 @@ const solutions = {
     title: 'Corporate ESG & Employee Benefits',
     subtitle:
       'Give employees an authentic annual repair & second-hand allowance that builds everyday sustainability habits while generating verified data for CSRD reporting.',
-    image: '/images/workplace-team.jpg',
+    image: './images/workplace-team.jpg',
     imageAlt: 'Colleagues in a sunlit European timber office with a freshly repaired laptop and headphones',
     imageCaption: 'High-engagement green perk for 500–5,000+ employee organizations.',
     highlights: [

@@ -47,7 +47,7 @@ export default function HowItWorks() {
             <div className="rounded-2xl overflow-hidden shadow-lg border border-stone-200/80 bg-white">
               <div className="aspect-[4/3] overflow-hidden">
                 <img
-                  src="/images/receipt-scan.jpg"
+                  src="./images/receipt-scan.jpg"
                   alt="Person photographing a paper repair receipt with a smartphone beside a repaired laptop"
                   className="w-full h-full object-cover"
                 />

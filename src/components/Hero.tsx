@@ -120,7 +120,7 @@ export default function Hero({ onBookDemo, onOpenOnePager }: HeroProps) {
               <div className="rounded-2xl overflow-hidden shadow-[0_24px_60px_-20px_rgba(15,61,46,0.22)] border border-stone-200/80 bg-white">
                 <div className="relative aspect-[16/10] overflow-hidden bg-stone-200">
                   <img
-                    src="/images/hero-workshop.jpg"
+                    src="./images/hero-workshop.jpg"
                     alt="Swiss repair artisan restoring a brushed-steel espresso machine in a sunlit workshop"
                     className="w-full h-full object-cover"
                   />
